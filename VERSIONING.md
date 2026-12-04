@@ -2,6 +2,7 @@
 
 [calipseo-model](https://github.com/un-fao/calipseo-model)|[calipseo-app](https://github.com/un-fao/calipseo-app)|[calipseo-mobile](https://github.com/un-fao/calipseo-mobile)|[calipseo-shiny](https://github.com/un-fao/calipseo-shiny)
 --------------|------------|--------------|--------------
+[`2.0-RC6`](https://github.com/un-fao/calipseo-model/releases/tag/v2.0-RC6) (2026-12-04)|-|-|-
 [`2.0-RC5`](https://github.com/un-fao/calipseo-model/releases/tag/v2.0-RC5) (2026-11-30)|-|-|-
 [`2.0-RC4`](https://github.com/un-fao/calipseo-model/releases/tag/v2.0-RC4) (2026-11-17)|>= [`3.3.0`](https://github.com/un-fao/calipseo-app/releases/tag/v3.3.0) (2026-11-17)|>= [`2.1.1`](https://github.com/un-fao/calipseo-mobile/releases/tag/v2.1.1) (2026-11-17)|>= [`3.1.0`](https://github.com/un-fao/calipseo-shiny/releases/tag/v3.1.0) (2026-11-17)
 [`2.0-RC3`](https://github.com/un-fao/calipseo-model/releases/tag/v2.0-RC3) (2026-11-03)|>= [`3.2.0`](https://github.com/un-fao/calipseo-app/releases/tag/v3.2.0) (2026-11-03)|>= [`2.1.0`](https://github.com/un-fao/calipseo-mobile/releases/tag/v2.1.0) (2026-11-04)|-
